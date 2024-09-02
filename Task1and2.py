@@ -31,3 +31,19 @@ sol = np.convolve(diceProbDist(20),
 print("s, P(S=s)\n")
 for i in range(0,len(sol)):
     print(str(left_column[i])+" , "+str(sol[i]))
+
+
+# Remeber the list sol begins from P(S=5) so S<=0 is the sum of next 5 elems
+task2sum = 0
+for i in range(0,6):
+    task2sum += sol[i]
+
+for i in range(40,46):
+    task2sum += sol[i]
+
+print(round(task2sum,5))
+check_corr_sum = 0
+for i in range(6,40):
+    check_corr_sum += sol[i]
+print(check_corr_sum)
+print(check_corr_sum+task2sum)
