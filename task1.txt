@@ -1,0 +1,15 @@
+
+Given smaples x_1 ... x_n of Rand Variables X_1 .... X_n
+
+The probability p =  P(a< sum(Xi)/n - μ <b ) can be calculated by the following method:
+ 
+ 
+
+We can let the X¯_sample = sum(xi)/n be the approximation for the  sum(Xi)/n
+and the  X¯_bootstrap  be the sampling distribution  for mu
+
+x¯_sample-X¯_bootstrap results in a list of values 
+
+Thereby the expression p can be approximated as:  P(a <x¯_sample-X¯_bootstrap<b) 
+which can be caluclated by finding the ratio of values in (x¯_sample-X¯_bootstrap) within the intervall (-4,6) and the list's lengt (which is equal to amount of bootstrap resamples)
+
